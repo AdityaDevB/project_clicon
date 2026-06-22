@@ -1,0 +1,168 @@
+html,
+body{
+    height: 100%;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+  margin : 0;
+  padding: 0;
+}
+
+.TopBar{
+  display: flex;
+  justify-content : space-between;
+  width : 100%;
+  Height : 33px;
+  background-color : #1B6392;
+  padding-top : 10px;
+  padding-bottom : 12px;
+  padding-left : 300px;
+  padding-right : 300px;
+  color : #FFFFFF;
+  box-sizing: border-box;
+}
+
+
+.follow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+#lang {
+  background-color: #1B6392;
+  color: #FFFFFF;
+  border: #1B6392;
+}
+
+.op {
+  gap: 5px;
+}
+
+.separator{
+    width: 1px;
+    height: 18px;
+    background-color: rgba(255,255,255,0.3);
+}
+
+.sep {
+  width: 100%;
+  height: 0.5px;
+  background-color: rgba(255,255,255,0.3);
+}
+
+.bar{
+  height: 88px;
+  width: 100%;
+  background-color : #1B6392;
+  color : #FFFFFF;
+  display : flex;
+  align-items: center;
+  padding: 0 300px;
+  margin: 0px;
+}
+
+#main_head {
+  font-weight: bold;
+  font-size: 32px;
+}
+
+.SearchBar {
+    width: 500px;
+    height: 48px;
+
+    background: white;
+    border-radius: 2px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 16px;
+    margin-left : 50px;
+}
+
+.SearchBar input{
+    width: 100%;
+    height: 100%;
+    border: none ;
+    outline: none;
+    font-size: 16px;
+    background: transparent;
+}
+
+.searchIcon{
+    font-size: 20px;
+    cursor: pointer;
+    color:black;
+}
+
+.LastIcon{
+  display:flex;
+  margin-left: auto;
+  gap: 10px;
+}
+
+.bottombar {
+  display:flex;
+  height:44px;
+  width:100%;
+  background-color: #ffffff;
+  align-items: center;
+}
+
+#category {
+  display: flex;
+  height: 33px;
+  width: 100px;
+  margin-left: 100px;
+  margin-top: 5px;
+  background-color: #F2F4F5;
+  border: none;
+}
+
+#trackicon{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-left: 40px;
+  color : #5F6C72;
+}
+
+.RouteName {
+  display: flex;
+  margin-top: 10px;
+  height: 44px;
+  width: 100%;
+  background-color: #F2F4F5;
+  color: #5F6C72;
+  align-items: center;
+  padding: 0 100px;
+
+}
+
+
+.footer {
+   width: 100%;
+    height: 424px;
+    background-color: #191C1F;
+    margin-top: 100px;
+}
+
+.Child {
+  height : 704px;
+  width : 100%;
+}
+
+/*signin*/
+
+
+
+

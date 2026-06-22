@@ -1,0 +1,62 @@
+.box{
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.form {
+
+    width: 400px;
+    background-color: azure;
+    border: 1px solid;
+    padding: 30px;
+    
+}
+
+.form h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #191C1F;
+}
+
+.title{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.title label{
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #191C1F;
+}
+
+.title input,
+.title textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CED4DA;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.title textarea {
+    min-height: 200px;
+    resize: vertical;
+}
+
+.createBtn {
+    width: 100%;
+    height: 50px;
+    background: #FA8232;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.createBtn:hover {
+    opacity: 0.9;
+}
